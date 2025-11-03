@@ -1,0 +1,80 @@
+/* homepage.css */
+.homepage {
+  width: 100%;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-section {
+  position: relative;
+  height: 50vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.content-overlay {
+  text-align: center;
+  color: white;
+  z-index: 2;
+}
+
+.portfolio-title {
+  font-size: 5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.breadcrumb {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.separator {
+  margin: 0 0.5rem;
+  color: yellow;
+}
+
+.content-section {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .portfolio-title {
+    font-size: 3rem;
+  }
+  
+  .breadcrumb {
+    font-size: 1rem;
+  }
+  
+  .hero-section {
+    height: 70vh;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-title {
+    font-size: 2rem;
+  }
+  
+  .breadcrumb {
+    font-size: 0.9rem;
+  }
+  
+  .hero-section {
+    height: 60vh;
+  }
+}
